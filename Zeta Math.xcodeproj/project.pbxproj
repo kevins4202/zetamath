@@ -35,16 +35,6 @@
 			path = "Zeta Math";
 			sourceTree = "<group>";
 		};
-		C342DF602EFFB2A700B41820 /* Zeta MathTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "Zeta MathTests";
-			sourceTree = "<group>";
-		};
-		C342DF6A2EFFB2A700B41820 /* Zeta MathUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "Zeta MathUITests";
-			sourceTree = "<group>";
-		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -76,8 +66,6 @@
 			isa = PBXGroup;
 			children = (
 				C342DF4F2EFFB2A500B41820 /* Zeta Math */,
-				C342DF602EFFB2A700B41820 /* Zeta MathTests */,
-				C342DF6A2EFFB2A700B41820 /* Zeta MathUITests */,
 				C342DF4E2EFFB2A500B41820 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -130,9 +118,6 @@
 			dependencies = (
 				C342DF5F2EFFB2A700B41820 /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				C342DF602EFFB2A700B41820 /* Zeta MathTests */,
-			);
 			name = "Zeta MathTests";
 			packageProductDependencies = (
 			);
@@ -152,9 +137,6 @@
 			);
 			dependencies = (
 				C342DF692EFFB2A700B41820 /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				C342DF6A2EFFB2A700B41820 /* Zeta MathUITests */,
 			);
 			name = "Zeta MathUITests";
 			packageProductDependencies = (

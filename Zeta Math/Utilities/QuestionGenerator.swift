@@ -14,11 +14,7 @@ struct QuestionGenerator {
 
         case .subtraction:
             a = Int.random(in: settings.minValue...settings.maxValue)
-            if settings.allowNegativeResults {
-                b = Int.random(in: settings.minValue...settings.maxValue)
-            } else {
-                b = Int.random(in: settings.minValue...a)
-            }
+            b = Int.random(in: settings.minValue...a)
             answer = operation.calculate(a, b)
 
         case .multiplication:

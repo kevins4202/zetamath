@@ -5,7 +5,6 @@ struct OperationSettings: Codable, Hashable {
     var isEnabled: Bool
     var minValue: Int
     var maxValue: Int
-    var allowNegativeResults: Bool
     var allowDecimals: Bool
 
     static func defaultSettings(for operation: MathOperation) -> OperationSettings {
@@ -16,7 +15,6 @@ struct OperationSettings: Codable, Hashable {
                 isEnabled: true,
                 minValue: 1,
                 maxValue: 100,
-                allowNegativeResults: false,
                 allowDecimals: false
             )
         case .subtraction:
@@ -25,7 +23,6 @@ struct OperationSettings: Codable, Hashable {
                 isEnabled: true,
                 minValue: 1,
                 maxValue: 100,
-                allowNegativeResults: false,
                 allowDecimals: false
             )
         case .multiplication:
@@ -34,7 +31,6 @@ struct OperationSettings: Codable, Hashable {
                 isEnabled: true,
                 minValue: 1,
                 maxValue: 12,
-                allowNegativeResults: false,
                 allowDecimals: false
             )
         case .division:
@@ -43,7 +39,6 @@ struct OperationSettings: Codable, Hashable {
                 isEnabled: false,
                 minValue: 1,
                 maxValue: 12,
-                allowNegativeResults: false,
                 allowDecimals: false
             )
         }
