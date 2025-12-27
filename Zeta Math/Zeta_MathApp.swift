@@ -11,7 +11,7 @@ import SwiftUI
 struct Zeta_MathApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            SettingsView()
         }
     }
 }
